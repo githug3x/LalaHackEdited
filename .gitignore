@@ -1,0 +1,22 @@
+# Gradle / Loom
+.gradle/
+build/
+run/
+loom-cache/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / crash reports
+*.log
+logs/
+crash-reports/

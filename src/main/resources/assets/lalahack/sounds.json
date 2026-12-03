@@ -1,0 +1,19 @@
+{
+  "armorwarn": {
+    "sounds": [
+      "lalahack:armorwarn"
+    ]
+  },
+  "effect.hexagram_strike": {
+    "category": "players",
+    "sounds": [
+      "lalahack:effect/hexagram_strike"
+    ]
+  },
+  "effect.execute_final_strike": {
+    "category": "players",
+    "sounds": [
+      "lalahack:effect/execute_final_strike"
+    ]
+  }
+}

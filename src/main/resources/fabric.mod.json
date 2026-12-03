@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "lalahack",
+  "version": "1.0.4",
+  "name": "LaLaHack",
+  "description": "Why LalaHack users are lala!?",
+  "authors": [
+    "Zongzi_AWA",
+    "LaLa"
+  ],
+  "contact": {
+    "repo": "https://github.com/kisskiss6728"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "accessWidener": "lalahack.accesswidener",
+  "entrypoints": {
+    "client": [
+      "bichi.bootstrap.OyVeyEntrypoint"
+    ],
+    "main": [
+      "bichi.bootstrap.OyVeyEntrypoint"
+    ]
+  },
+  "mixins": [
+    "lalahack.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "\u003e\u003d0.18.4",
+    "fabric": "*",
+    "minecraft": "1.21.11"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/catformat-core-2.1.0.jar"
+    },
+    {
+      "file": "META-INF/jars/catformat-fabric-2.1.0.jar"
+    },
+    {
+      "file": "META-INF/jars/core-3.5.2.jar"
+    },
+    {
+      "file": "META-INF/jars/jlayer-1.0.1.4.jar"
+    },
+    {
+      "file": "META-INF/jars/jna-5.17.0.jar"
+    },
+    {
+      "file": "META-INF/jars/jna-platform-5.17.0.jar"
+    },
+    {
+      "file": "META-INF/jars/skija-shared-0.116.4.jar"
+    },
+    {
+      "file": "META-INF/jars/skija-windows-x64-0.116.4.jar"
+    },
+    {
+      "file": "META-INF/jars/types-0.2.0.jar"
+    }
+  ]
+}

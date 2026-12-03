@@ -1,0 +1,6 @@
+Nebula sky texture: SN3636 by Peter Jurik.
+Source: https://superhivemarket.com/products/360-degree-hdri-full-sphere-panoramic-space-background-with-starfield-and-nebula-sn3636
+Input: the user-confirmed and attached 1200x600 display-preview panorama.
+No full-resolution product purchase or 16K download was performed.
+The JPEG image bytes are unmodified. Runtime mapping uses a narrow wrap/pole blend.
+The previously generated image was rejected and is not packaged.
